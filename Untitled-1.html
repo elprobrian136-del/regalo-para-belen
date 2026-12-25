@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi Belén ❤️💟</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* PRIMERA PANTALLA */
+.inicio {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: linear-gradient(135deg, #ffb6d9, #ffd6e8, #ff9fc9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contenido-inicio {
+    text-align: center;
+    z-index: 2;
+}
+
+.boton {
+    display: inline-block;
+    padding: 17px 42px;
+    background: #ff4f9a;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-radius: 30px;
+    box-shadow: 0 5px 20px #d9368055;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    transform: scale(1.08);
+    background: #f52d83;
+}
+
+.subtitulo {
+    margin-top: 16px;
+    color: #a52b65;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* DECORACIONES */
+.decoracion {
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+}
+
+.p1 { top: 8%; left: 8%; font-size: 35px; }
+.p2 { top: 15%; right: 10%; font-size: 30px; }
+.p3 { bottom: 15%; left: 12%; font-size: 35px; }
+.p4 { bottom: 10%; right: 12%; font-size: 40px; }
+.p5 { top: 42%; left: 5%; font-size: 25px; }
+.p6 { top: 55%; right: 7%; font-size: 30px; }
+.p7 { top: 5%; left: 48%; font-size: 27px; }
+.p8 { bottom: 5%; left: 48%; font-size: 30px; }
+
+/* SEGUNDA PANTALLA */
+.segunda {
+    display: none;
+    min-height: 100vh;
+    min-height: 100svh;
+    background: radial-gradient(circle, #191019, #050505 75%);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 15px;
+}
+
+body:has(#segunda:target) .inicio {
+    display: none;
+}
+
+body:has(#segunda:target) .segunda {
+    display: flex;
+}
+
+/* CORAZÓN CENTRAL */
+.corazon {
+    position: relative;
+    width: min(92vw, 520px);
+    aspect-ratio: 1 / 0.95;
+    z-index: 2;
+}
+
+.corazon svg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    filter: drop-shadow(0 0 12px #ff55b5aa);
+}
+
+.texto-corazon {
+    position: absolute;
+    top: 26%;
+    left: 14%;
+    width: 72%;
+    height: 53%;
+    overflow-y: auto;
+    text-align: center;
+    padding: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #ff75c1 transparent;
+}
+
+.texto-corazon h2 {
+    color: #ff8acb;
+    font-size: clamp(15px, 4vw, 22px);
+    margin-bottom: 12px;
+}
+
+.texto-corazon p {
+    font-size: clamp(11px, 2.9vw, 15px);
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.texto-corazon strong {
+    color: #ff8acb;
+}
+
+/* CORAZONES DECORATIVOS */
+.flotante {
+    position: absolute;
+    user-select: none;
+    pointer-events: none;
+    animation: flotar 4s ease-in-out infinite;
+}
+
+.f1 { top: 8%; left: 8%; font-size: 30px; }
+.f2 { top: 15%; right: 10%; font-size: 27px; animation-delay: 1s; }
+.f3 { bottom: 12%; left: 8%; font-size: 32px; animation-delay: 2s; }
+.f4 { bottom: 9%; right: 9%; font-size: 35px; animation-delay: 1.5s; }
+.f5 { top: 45%; left: 3%; font-size: 25px; }
+.f6 { top: 50%; right: 4%; font-size: 28px; animation-delay: 2s; }
+.f7 { top: 4%; left: 45%; font-size: 25px; }
+.f8 { bottom: 3%; left: 45%; font-size: 28px; }
+.f9 { top: 28%; left: 15%; font-size: 22px; }
+.f10 { bottom: 28%; right: 15%; font-size: 23px; }
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+.volver {
+    position: absolute;
+    bottom: 12px;
+    color: #ff9bd1;
+    font-size: 12px;
+    text-decoration: none;
+    z-index: 3;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PRIMERA PANTALLA -->
+
+<section class="inicio" id="inicio">
+
+    <span class="decoracion p1">💗</span>
+    <span class="decoracion p2">🎄</span>
+    <span class="decoracion p3">💕</span>
+    <span class="decoracion p4">🎁</span>
+    <span class="decoracion p5">❤️</span>
+    <span class="decoracion p6">✨</span>
+    <span class="decoracion p7">🎄</span>
+    <span class="decoracion p8">💖</span>
+
+    <div class="contenido-inicio">
+        <a href="#segunda" class="boton">CONTINUAR ❤️</a>
+        <p class="subtitulo">Para mi Belén 💗</p>
+    </div>
+
+</section>
+
+
+<!-- SEGUNDA PANTALLA -->
+
+<section class="segunda" id="segunda">
+
+    <span class="flotante f1">❤️</span>
+    <span class="flotante f2">💗</span>
+    <span class="flotante f3">🫶🏻</span>
+    <span class="flotante f4">💕</span>
+    <span class="flotante f5">💞</span>
+    <span class="flotante f6">💖</span>
+    <span class="flotante f7">💘</span>
+    <span class="flotante f8">❤️‍🩹</span>
+    <span class="flotante f9">💝</span>
+    <span class="flotante f10">❣️</span>
+
+    <div class="corazon">
+
+        <svg viewBox="0 0 500 500"
+             xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M250 455
+                C210 420 55 315 55 190
+                C55 90 180 50 250 145
+                C320 50 445 90 445 190
+                C445 315 290 420 250 455Z"
+                fill="#090509"
+                stroke="#ff75c1"
+                stroke-width="5"
+            />
+        </svg>
+
+        <div class="texto-corazon">
+
+            <h2>🎄❤️ Feliz Navidad, mi Belén ❤️🎄</h2>
+
+            <p>
+            Sé q llevamos poquito tiempo juntos, pero quiero q sepas q desde q llegaste a mi vida te has convertido en alguien muy especial para mí. 🥺💗
+            Quizás todavía nos falten muchas cosas por vivir, muchos momentos por compartir y muchos recuerdos por crear, pero de algo estoy seguro: quiero seguir compartiendo todo eso contigo. 🫶🏻
+            </p>
+
+            <p>
+            Aunque hoy no pueda estar ahí a tu lado para pasar esta Navidad, quiero q sepas q me hubiera encantado poder abrazarte, verte sonreír y compartir contigo este momento tan bonito. A veces la distancia no nos permite estar donde quisiéramos, pero eso no significa q te tenga menos presente. ❤️‍🩹
+            </p>
+
+            <p>
+            Espero q hoy puedas disfrutar mucho, q sonrías y q tengas una noche muy bonita. Y aunque no esté ahí contigo, quiero q recuerdes q hay alguien q te ama muchísimo y q está pensando en ti. 🥹💞
+            </p>
+
+            <p>
+            Gracias por llegar a mi vida, por cada momento, cada conversación, cada sonrisa y por hacerme sentir tantas cosas bonitas. No sé qué nos espera más adelante, pero sí sé q quiero seguir conociéndote, cuidando lo nuestro y creando muchos recuerdos a tu lado. 💗
+            </p>
+
+            <p>
+            Nunca olvides lo mucho q te amo, mi niña. Ojalá esta sea una de muchas Navidades q podamos compartir juntos, esta vez cerquita, sin tener q extrañarnos. 🎁🎄
+            </p>
+
+            <p>
+            <strong>Feliz Navidad, mi Belén. Te amo muchísimo. ❤️🫶🏻</strong>
+            </p>
+
+        </div>
+    </div>
+
+    <a href="#inicio" class="volver">Volver al inicio</a>
+
+</section>
+
+</body>
+</html>
